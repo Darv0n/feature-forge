@@ -1,0 +1,7 @@
+{
+  "name": "feature-forge",
+  "description": "Feature development workflow with explicit state propagation between phases. Improved architecture: each phase writes artifacts that downstream agents can read, closing enthymeme gaps across subagent boundaries.",
+  "author": {
+    "name": "TrashWizard"
+  }
+}
