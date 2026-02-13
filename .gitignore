@@ -1,0 +1,4 @@
+*.local.md
+.forge/
+.DS_Store
+Thumbs.db
